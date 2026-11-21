@@ -1,3 +1,4 @@
+alpine
 hiyouga/penguinharness:0.2.18
 rabbitmq:3.13-management
 minio/minio:latest
