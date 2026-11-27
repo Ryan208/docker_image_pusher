@@ -9,7 +9,7 @@ node:22-alpine
 postgres:16
 maven:3.9-eclipse-temurin-21-alpine
 eclipse-temurin:21-jre
-eclipse-temurin:21-jre-alpine
+eclipse-temurin:21-jdk-alpine
 php:7.1-cli
 php:8.3-fpm
 php:8.3-apache
