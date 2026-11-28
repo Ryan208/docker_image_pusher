@@ -15,6 +15,7 @@ php:8.3-apache
 jenkins/jenkins:2.541.1
 mysql:8.0.44
 nginx:1.29.3
+nginx:alpine
 uozi/nginx-ui:v2.3.2
 apache/skywalking-ui:9.0.0
 apache/skywalking-oap-server:9.0.0
